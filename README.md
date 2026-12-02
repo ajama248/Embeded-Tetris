@@ -5,10 +5,9 @@ A classic **Tetris** game implemented in **C** for the **UNO32** chipkit. This p
 ## Features
 
 - Classic Tetris gameplay
-- Rotating tetrominoes
 - Line clearing and scoring
 - Game over detection
-- Display output on [OLED/TFT/Serial Console]
+- Display output on chipkit
 - Input via buttons or keyboard interface
 
 ## Hardware Requirements
